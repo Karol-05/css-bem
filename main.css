@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #03be1c;
+}
+
+.jogos {
+    max-width: 640px;
+    width: 100%;
+    margin: 56px auto;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-column-gap: 1%;
+}
+
+.jogo {}
+
+    .jogo-imagem { /* elemento */
+        width: 100%;
+    }
+
+    .jogo-nome { /* elemento */
+        font-size: 1.2em;
+        margin: 8px 0;
+    }
+
+    .jogo-descricao { /* elemento */
+        color: #fff;
+    }
+
+    .btn {
+        padding: 8px;
+        border-radius: 4px;
+        background-color: #fd2222;
+        color: #fff;
+    }
+
+    .em-destaque { /* modificador */
+        border: 2px solid black;
+        color: #fff;
+        padding: 8px;
+        background-color: #fd2222;
+        
+        .jogo-descricao,
+        .jogo-nome {
+            color: #fff;
+            background-color: #fd2222;
+        }
+
+        .btn {
+            background-color: #fff;
+            color:#fe2222;
+        }
+    }   
